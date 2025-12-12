@@ -1,0 +1,54 @@
+.kata {
+    width: 800px;
+    height: 1000px;
+    background-color: rgb(4, 85, 67);
+    border-radius: 25px;
+}
+
+.salon {
+    border-radius: 25px;
+}
+.tashqi {
+    border-radius: 25px;
+}
+.katta {
+    width: 550px;
+    height: 550px;
+    border-radius: 25px;
+    margin-left: 125px;
+    background-color: rgb(44, 44, 44);
+
+}
+.row {
+    margin-left: 40px;
+}
+.ikkinchi {
+    margin-left: 40px;
+}
+
+.tugma {
+    width: 400px;
+    height: 40px;
+    border-radius: 25px;
+    background-color: rgb(5, 252, 190);
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.tugma:hover {
+  background-color: rgb(0, 241, 72); /* Change background on hover */
+  width: 350px;
+  height: 40px;
+  color: rgb(27, 13, 13);
+  transition: 2s;
+}
+.mini {
+    width: 550px;
+    height: 300px;
+    border-radius: 25px;
+    margin-left: 125px;
+    background-color:rgb(44, 44, 44) ;
+    color: white;
+}
